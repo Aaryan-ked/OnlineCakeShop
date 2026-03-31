@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Our Cakes - Online Cake Shop</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff0f5;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #ff1493;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #d63384;
+      margin-top: 50px;
+    }
+
+    .cake-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      max-width: 1000px;
+      margin: 30px auto;
+    }
+
+    .cake-card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .cake-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .cake-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .cake-info {
+      padding: 15px;
+    }
+
+    .cake-info h3 {
+      margin: 10px 0 5px;
+      color: #d63384;
+    }
+
+    .cake-info p {
+      margin: 0;
+      font-weight: bold;
+    }
+
+    .cake-info form {
+      margin-top: 10px;
+    }
+
+    .button {
+      background: linear-gradient(to right, #ff5f6d, #ffc371);
+      border: none;
+      padding: 10px 20px;
+      border-radius: 50px;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .button:hover {
+      background: linear-gradient(to right, #ff416c, #ff4b2b);
+    }
+
+    .nav-links {
+      margin-top: 40px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: white;
+      background: #ff69b4;
+      padding: 10px 20px;
+      border-radius: 50px;
+      margin: 10px;
+      font-weight: bold;
+    }
+
+    .nav-links a:hover {
+      background: #d63384;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🍰 Explore Our Cakes</h1>
+
+  <!-- Best Sellers Section -->
+  <h2>Best Sellers</h2>
+  <div class="cake-grid">
+    <!-- Chocolate Cake -->
+    <div class="cake-card">
+      <img src="assets/images/chocolate_cake.jpg" alt="Chocolate Cake">
+      <div class="cake-info">
+        <h3>Chocolate Cake</h3>
+        <p>₹400</p>
+        <form onsubmit="addToCart(event, this)">
+          <input type="hidden" name="name" value="Chocolate Cake">
+          <input type="hidden" name="price" value="400">
+          <input class="button" type="submit" value="Add to Cart">
+        </form>
+      </div>
+    </div>
+
+    <!-- Red Velvet Cake -->
+    <div class="cake-card">
+      <img src="assets/images/red_velvet.jpg" alt="Red Velvet Cake">
+      <div class="cake-info">
+        <h3>Red Velvet Cake</h3>
+        <p>₹450</p>
+        <form onsubmit="addToCart(event, this)">
+          <input type="hidden" name="name" value="Red Velvet Cake">
+          <input type="hidden" name="price" value="450">
+          <input class="button" type="submit" value="Add to Cart">
+        </form>
+      </div>
+    </div>
+
+    <!-- Butterscotch Cake -->
+    <div class="cake-card">
+      <img src="assets/images/butterscotch.jpg" alt="Butterscotch Cake">
+      <div class="cake-info">
+        <h3>Butterscotch Cake</h3>
+        <p>₹420</p>
+        <form onsubmit="addToCart(event, this)">
+          <input type="hidden" name="name" value="Butterscotch Cake">
+          <input type="hidden" name="price" value="420">
+          <input class="button" type="submit" value="Add to Cart">
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- All Cakes Section -->
+  <h2>All Cakes</h2>
+  <div class="cake-grid">
+    <!-- Vanilla Cake -->
+    <div class="cake-card">
+      <img src="assets/images/vanilla_cake.jpg" alt="Vanilla Cake">
+      <div class="cake-info">
+        <h3>Vanilla Cake</h3>
+        <p>₹350</p>
+        <form onsubmit="addToCart(event, this)">
+          <input type="hidden" name="name" value="Vanilla Cake">
+          <input type="hidden" name="price" value="350">
+          <input class="button" type="submit" value="Add to Cart">
+        </form>
+      </div>
+    </div>
+
+    <!-- Blueberry Cake -->
+    <div class="cake-card">
+      <img src="assets/images/blueberry.jpg" alt="Blueberry Cake">
+      <div class="cake-info">
+        <h3>Blueberry Cake</h3>
+        <p>₹470</p>
+        <form onsubmit="addToCart(event, this)">
+          <input type="hidden" name="name" value="Blueberry Cake">
+          <input type="hidden" name="price" value="470">
+          <input class="button" type="submit" value="Add to Cart">
+        </form>
+      </div>
+    </div>
+
+    <!-- Pineapple Cake -->
+    <div class="cake-card">
+      <img src="assets/images/pineapple.jpg" alt="Pineapple Cake">
+      <div class="cake-info">
+        <h3>Pineapple Cake</h3>
+        <p>₹380</p>
+        <form onsubmit="addToCart(event, this)">
+          <input type="hidden" name="name" value="Pineapple Cake">
+          <input type="hidden" name="price" value="380">
+          <input class="button" type="submit" value="Add to Cart">
+        </form>
+      </div>
+    </div>
+
+    <!-- Mocha Cake -->
+    <div class="cake-card">
+      <img src="assets/images/mocha.jpg" alt="Mocha Cake">
+      <div class="cake-info">
+        <h3>Mocha Cake</h3>
+        <p>₹490</p>
+        <form onsubmit="addToCart(event, this)">
+          <input type="hidden" name="name" value="Mocha Cake">
+          <input type="hidden" name="price" value="490">
+          <input class="button" type="submit" value="Add to Cart">
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="nav-links">
+    <a href="cart.php">🛒 View Cart</a>
+    <a href="index.html">🏠 Home</a>
+  </div>
+
+  <script>
+    function addToCart(event, formElement) {
+      event.preventDefault();
+
+      const formData = new FormData(formElement);
+
+      fetch("add_to_cart.php", {
+        method: "POST",
+        body: formData
+      })
+      .then(res => res.text())
+      .then(data => {
+        if (data === "SUCCESS") {
+          alert("🎂 Cake added to cart!");
+        } else if (data === "LOGIN_REQUIRED") {
+          alert("⚠️ Please log in to add cakes to cart.");
+          window.location.href = "backend/login.php";
+        } else {
+          alert("❌ Something went wrong.");
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>

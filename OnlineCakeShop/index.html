@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Online Cake Shop</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: url('assets/images/bg_cake.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: white;
+      text-align: center;
+      min-height: 100vh;
+    }
+
+    .logout-button {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+      background: linear-gradient(to right, #ff6a00, #ee0979);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s ease;
+    }
+
+    .logout-button:hover {
+      background: linear-gradient(to right, #d31027, #ea384d);
+    }
+
+    main {
+      padding-top: 120px;
+    }
+
+    h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+
+    h3 {
+      font-weight: normal;
+      margin-bottom: 40px;
+      color: #ffdce0;
+    }
+
+    .button {
+      display: inline-block;
+      margin: 15px;
+      padding: 14px 30px;
+      font-size: 16px;
+      font-weight: bold;
+      color: white;
+      background: linear-gradient(to right, #ff5f6d, #ffc371);
+      border: none;
+      border-radius: 50px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.3s ease-in-out;
+    }
+
+    .button:hover {
+      background: linear-gradient(to right, #ff416c, #ff4b2b);
+      transform: scale(1.05);
+    }
+
+    .about-section {
+      max-width: 600px;
+      margin: 50px auto;
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 25px;
+      border-radius: 15px;
+      color: #ffe4f0;
+      font-size: 16px;
+      line-height: 1.6;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    footer {
+      margin-top: 50px;
+      padding: 15px;
+      font-size: 14px;
+      background: rgba(0, 0, 0, 0.4);
+      color: #ddd;
+    }
+
+    .socials a {
+      color: #ffb6c1;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    .socials a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Logout Button -->
+  <a href="backend/logout.php" class="logout-button">🚪 Logout</a>
+
+  <main>
+    <h1>🎂 Welcome to the Online Cake Shop</h1>
+    <h3>Every bite is a celebration. Order your favorite cake now!</h3>
+
+    <div>
+      <!-- Hello Button comes first -->
+      <button class="button" onclick="showGreeting()">👋 Say Hello</button>
+      <a class="button" href="backend/login.php">Login</a>
+      <a class="button" href="backend/register.php">Register</a>
+      <a class="button" href="cakes.php">View Cakes</a>
+      <a class="button" href="cart.php">View Cart</a>
+    </div>
+
+    <div class="about-section">
+      <h2>About Us</h2>
+      <p>
+        At Online Cake Shop, we bake happiness fresh every day. Whether it's a birthday, anniversary, or just a sweet craving, our cakes are made with love and the finest ingredients. Choose from a wide variety of flavors and enjoy doorstep delivery!
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    Contact us: cake@example.com | +91-9876543210
+    <div class="socials">
+      <a href="#">Instagram</a> |
+      <a href="#">Facebook</a> |
+      <a href="#">Twitter</a>
+    </div>
+  </footer>
+
+  <script>
+    function showGreeting() {
+      alert("🎉 Hello! Welcome to our Cake Shop 🍰");
+    }
+  </script>
+
+</body>
+</html>
